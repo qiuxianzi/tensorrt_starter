@@ -32,8 +32,8 @@ LIBS          :=  -L "$(CUDA_DIR)/lib64" \
                   -lcudart -lcublas -lcudnn
 
 ifeq ($(DEBUG),1)
-CUDAFLAGS     +=  -g -O0
-CXXFLAGS      +=  -g -O0
+CUDAFLAGS += -g -G -O0
+CXXFLAGS  += -g -O0
 else
 CUDAFLAGS     +=  -O3
 CXXFLAGS      +=  -O3
